@@ -13,7 +13,7 @@ const Navbar = () => {
       setIsScrolled(window.scrollY > 50);
 
       // Scroll spy logic: find which section is in view
-      const menuItems = ["about", "skills", "experience", "projects", "education"];
+      const menuItems = ["about", "skills", "experience", "projects", "education","contact"];
       let currentSection = "about";
 
       for (const id of menuItems) {
@@ -66,8 +66,8 @@ const Navbar = () => {
         {/* Logo */}
         <div className="text-lg font-semibold cursor-pointer select-none">
           <span className="text-[#8245ec]">&lt;</span>
-          <span className="text-white">Munib</span>
-          <span className="text-[#8245ec]">/</span>
+          <span className="text-white">Munib </span>
+          {/* <span className="text-[#8245ec]">/</span> */}
           <span className="text-white">Ur Rehman</span>
           <span className="text-[#8245ec]">&gt;</span>
         </div>
@@ -76,15 +76,19 @@ const Navbar = () => {
         <ul className="hidden md:flex space-x-8 text-gray-300">
           {menuItems.map((item) => (
             <li
-              key={item.id}
-              className={`cursor-pointer hover:text-[#8245ec] border-b-4 pb-1 ${
-                activeSection === item.id
-                  ? "text-[#8245ec] border-[#8245ec]"
-                  : "border-transparent"
-              } transition-all duration-300`}
-            >
-              <button onClick={() => handleMenuItemClick(item.id)}>{item.label}</button>
-            </li>
+  className={`hover:text-[#8245ec] border-b-4 pb-1 ${
+    activeSection === item.id
+      ? "text-[#8245ec] border-[#8245ec]"
+      : "border-transparent"
+  } transition-all duration-300`}
+>
+  <button
+    className="cursor-pointer"
+    onClick={() => handleMenuItemClick(item.id)}
+  >
+    {item.label}
+  </button>
+</li>
           ))}
         </ul>
 

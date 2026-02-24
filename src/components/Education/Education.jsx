@@ -94,7 +94,7 @@ const Education = () => {
     };
 
     return (
-        <section id="education" className="px-[7vw] py-20 text-center">
+        <section id="education" className="scroll-mt-20 px-[7vw] py-20 text-center">
             {/* Education Section */}
             <h2 className="text-4xl font-bold text-white mb-3 text-center">
     <span className="mr-2">🎓</span>

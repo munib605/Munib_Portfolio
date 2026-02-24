@@ -41,7 +41,7 @@ const Projects = () => {
   return (
     <section
       id="projects"
-      className="py-24 px-[6vw] md:px-[7vw] lg:px-[15vw] font-sans bg-skills-gradient clip-path-custom"
+      className="scroll-mt-20 py-12 px-[6vw] md:px-[7vw] lg:px-[15vw] font-sans bg-skills-gradient clip-path-custom"
     >
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-4xl font-bold text-white underline decoration-[#8245ec] decoration-4 underline-offset-8">

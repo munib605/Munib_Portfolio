@@ -16,7 +16,7 @@ const Experience = () => {
     return (
         <section
             id="experience"
-            className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans bg-skills-gradient clip-path-custom"
+            className="scroll-mt-20 py-12 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans bg-skills-gradient clip-path-custom"
         >
             {/* Section Title */}
             <div className="text-center mb-16">
